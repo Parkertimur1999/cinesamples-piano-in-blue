@@ -69,3 +69,4 @@ Both add realism. Pedal noise captures the mechanical damper sound, and release 
 Cinesamples and Piano In Blue are trademarks of Cinesamples, Inc. Steinway is a trademark of Steinway & Sons. This page is an unofficial quick-start guide and is not affiliated with or endorsed by either company.
 
 <!-- m:85611f8a55 -->
+
